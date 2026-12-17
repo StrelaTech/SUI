@@ -1,0 +1,16 @@
+name: sui_example
+description: Light and dark SUI demo side by side.
+publish_to: none
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sui:
+    path: ../
+
+flutter:
+  uses-material-design: true
